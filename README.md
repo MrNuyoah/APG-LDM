@@ -1,6 +1,5 @@
-# AFG-LDM
+# APG-LDM
 
 ## Code availability
 
-We will release the source code for AFG-LDM in this repository.
-
+We will release the source code for APG-LDM in this repository.
